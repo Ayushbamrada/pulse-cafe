@@ -1,10 +1,18 @@
-// src/data/menuData.js
 export const menuData = [
+  {
+    category: "Momos",
+    items: [
+      { name: "Veg Momo (4 pcs)", price: 40 },
+      { name: "Veg Momo (8 pcs)", price: 80 },
+      { name: "Paneer Momo (4 pcs)", price: 49 },
+      { name: "Paneer Momo (8 pcs)", price: 99 }
+    ]
+  },
   {
     category: "Combos",
     items: [
-      { name: "Cheese Dips (8 piece) + 2 Tea", price: 99, tags: ["Best Seller"] },
-      { name: "Garlic Dips (6 pieces) + 2 Tea", price: 99, tags: ["Popular"] }
+      { name: "Cheese Dips (8 piece) + 2 Tea", price: 99 },
+      { name: "Garlic Dips (6 pieces) + 2 Tea", price: 99 }
     ]
   },
   {
@@ -22,16 +30,9 @@ export const menuData = [
     items: [
       { name: "Plain Pizza", price: 100 },
       { name: "Veg Cheese Pizza", price: 160 },
-      { name: "Onion Capsicum Pizza", price: 170 },
+      { name: "Onion Capsi. Pizza", price: 170 },
       { name: "Sweet Corn Pizza", price: 180 },
       { name: "Special Pizza", price: 220 }
-    ]
-  },
-  {
-    category: "Kulhad Pizza",
-    items: [
-      { name: "Veg Cheese Kulhad Pizza", price: 79 },
-      { name: "Sweet Corn Kulhad Pizza", price: 89 }
     ]
   },
   {
@@ -41,6 +42,13 @@ export const menuData = [
       { name: "Red Sauce Pasta", price: 120 },
       { name: "Mix Sauce Pasta", price: 130 },
       { name: "Special Pasta", price: 140 }
+    ]
+  },
+  {
+    category: "Kulhad Pizza",
+    items: [
+      { name: "Veg Cheese Kulhad Pizza", price: 79 },
+      { name: "Sweet Corn Kulhad Pizza", price: 89 }
     ]
   },
   {
